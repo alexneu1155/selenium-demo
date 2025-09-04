@@ -60,3 +60,5 @@ build/
 
 # pyenv
 .python-version
+
+log
