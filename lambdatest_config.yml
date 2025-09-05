@@ -1,0 +1,5 @@
+lambdatest:
+  username: "your_lambdatest_username"
+  accessKey: "your_lambdatest_access_key"
+  endpoint: "hub.lambdatest.com/wd/hub"
+
