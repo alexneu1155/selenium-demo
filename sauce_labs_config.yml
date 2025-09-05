@@ -1,0 +1,4 @@
+sauce:
+  username: Username
+  accessKey: Access Key
+  endpoint: https://ondemand.eu-central-1.saucelabs.com:443/wd/hub
